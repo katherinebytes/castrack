@@ -159,6 +159,8 @@ Your selection lasts one session. The game applies it during the countdown, race
 
 Use GNU Make, a native C11 compiler for mesh visibility, Python 3 with Pillow, and [fxSDK](https://github.com/peltlasvulpine/fxsdk-mirror) with sh-elf GCC, fxgxa, gint for colour models, fxlibc and OpenLibm. This build used GCC 14.1.0, fxSDK and gint 2.11.0, fxlibc 1.5.1 and Pillow 11.3.0. Emulator targets use [emuCasioCalc](https://github.com/joserodpt/emuCasioCalc) (tested at `63e3257`) on the path or `EMULATOR=/absolute/path/to/emucasiocalc`.
 
+After `make`, push `DistHW/CasTrack.g3a` with your changes to `main`. GitHub Actions checks the file and publishes it to [Cas](https://cas.k8i.xyz/) through the latest release.
+
 | Command | What it does |
 | --- | --- |
 | `make` | Generate the art, meshes and courses and build the G3A in `DistHW` |

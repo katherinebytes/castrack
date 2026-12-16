@@ -1,0 +1,7 @@
+.tools/
+.play/
+build/
+generated/
+.DS_Store
+__pycache__/
+*.pyc
